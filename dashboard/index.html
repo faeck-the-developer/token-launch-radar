@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by what a launch would be worth</title>
+<meta name="description" content="A radar for protocols that record no token: ranked by an implied launch value derived from the snapshot's own TVL, peer multiples, growth and track record, with a farm plan for each.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="mark" aria-hidden="true"><span class="sweep"></span></span>
+    <span class="brand-text">Token<i>Radar</i></span>
+  </a>
+  <nav class="nav" aria-label="Views">
+    <a href="#/" data-nav="board">Board</a>
+    <a href="#/live" data-nav="live">Already trading</a>
+    <a href="#/method" data-nav="method">Method</a>
+  </nav>
+  <p class="stamp" id="stamp">loading the snapshot…</p>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  <p>Token Radar reads one sealed DefiLlama snapshot and ranks the protocols in it that record no token. An implied value is this page's own claim, never a forecast: it says what a protocol of this size, category and record is valued at when its peers' tokens trade.</p>
+  <p class="tiny" id="foot-meta"></p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
