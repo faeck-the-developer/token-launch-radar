@@ -95,8 +95,10 @@ writeFileSync(
 );
 
 const top = radar.entries[0]!;
+const covered = snapshot.watchlist.filter((slug) => radar.entries.some((e) => e.slug === slug)).length;
 process.stdout.write(
   `token radar: ${radar.protocols} protocols, ${radar.pre_token} record no token, ${radar.watchlist_size} on the watchlist\n` +
+    `token radar: watchlist covered ${covered}/${snapshot.watchlist.length}, ${radar.excluded.length} products set aside\n` +
     `token radar: top of the board ${top.name} (${top.slug}) at $${top.implied_value_usd.toLocaleString('en-US')}\n` +
     `token radar: wrote board.json (${rows.length} rows), data.js, dashboard/ (${dash.length} files), screenshots/ (${shots.length}) and dossier.json\n`,
 );
